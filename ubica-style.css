@@ -198,3 +198,17 @@ a:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
   .js [data-reveal] { opacity: 1; transform: none; transition: none; }
   .btn { transition: none; }
 }
+
+/* Navegación de servicios: ampliación TeUbico */
+.service-link { display:inline-block; margin-top:16px; color:var(--volt); font-weight:600; font-size:.875rem; border-bottom:1px solid var(--volt); }
+.service-nav { display:flex; flex-wrap:wrap; gap:12px 24px; margin-top:28px; }
+.service-nav a { font-size:.875rem; }
+.service-back { display:inline-block; margin-top:12px; font-size:.875rem; border-bottom:1px solid var(--ink); }
+.service-page .hero { min-height:100svh; }
+.service-page .problem .grid { grid-template-columns:1fr; max-width:1040px; }
+.service-page .problem p { max-width:720px; }
+.service-page .plan-grid { max-width:620px; margin-inline:auto; grid-template-columns:1fr; }
+.service-page .plan:not(.plan-top) .precio { margin-bottom:16px; }
+.service-page .plan p:not(.precio) { color:var(--muted); margin-bottom:20px; }
+.service-page .pack .service-nav { justify-content:center; }
+.service-page .pack .service-nav a { border-bottom:1px solid var(--volt); }

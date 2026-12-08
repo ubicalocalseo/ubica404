@@ -1,0 +1,6 @@
+TEUBICO — AMPLIACIÓN
+
+Copia los archivos de este ZIP sobre una copia de tu proyecto actual, conservando las carpetas originales fonts/ e images/. No se adjuntaron estas carpetas y no se incluyen en el ZIP. No borres recursos existentes.
+Prueba localmente con python -m http.server 8000 desde la raíz del proyecto completo y abre http://localhost:8000/. Las rutas absolutas requieren un servidor HTTP.
+Publica el proyecto completo en Cloudflare después de revisar la vista móvil y escritorio. No se ha publicado ni probado en navegador.
+Se conservan los planes originales, se corrige el JSON-LD de la portada y el formato de precio Arranque, se añaden enlaces a cuatro servicios y se amplía el sitemap. No incluye portafolio.
