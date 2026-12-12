@@ -58,3 +58,22 @@ html[data-period="2026"] .y2027,html[data-period="2027"] .y2026{display:none}
 .pack .btn .tu-pin,.portfolio-cta .btn .tu-pin,.guide-btn .tu-pin,.guide-card .tu-pin{color:var(--ink)}
 .btn .tu-pin{height:21px;width:17px;margin:0}
 .tu-head nav .tu-pin{height:17px;width:14px}
+
+/* Condiciones visibles y detalle opcional de cada plan */
+#planes .plan .precio{margin-bottom:0}
+.tu-pay,.tu-time{font-weight:600;font-size:.92rem}
+.tu-pay{margin-bottom:18px}
+#planes .plan>ul{margin-bottom:14px}
+.tu-extra{margin:12px 0 20px;text-align:left;border-top:1px solid var(--line)}
+.tu-extra summary{padding:13px 0;cursor:pointer;font-weight:800;font-size:.94rem}
+.tu-extra summary:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.tu-extra summary::marker{color:var(--ink)}
+.tu-extra p,.tu-extra li{font-size:.92rem;line-height:1.55}
+.tu-bill{max-width:760px;margin-inline:auto}
+#planes .plan .tu-extra ul{margin:0}
+@media(max-width:650px){
+.wsp-float{width:50px;height:50px;justify-content:center;padding:0;bottom:calc(14px + env(safe-area-inset-bottom));right:14px}
+.wsp-float span{display:none}
+.wsp-float svg{width:24px;height:24px}
+.tu-foot{padding-bottom:calc(78px + env(safe-area-inset-bottom))}
+}
